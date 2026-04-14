@@ -8,6 +8,6 @@ import RegisterDto from "./dto/register.dto.js";
 const router = Router();
 
 
-router.post("/register", validate(RegisterDto), controller.register)
+router.post("/register", validate (RegisterDto), controller.register)
 
 export default router;

@@ -17,7 +17,12 @@ class ApiError extends Error{
         return new ApiError(409, message)
     }
 
-
+    static forbidden(message = "Forbidden"){
+        return new ApiError(412, message)
+    }
+    static notFound(message = "Not found"){
+        return new ApiError(404, message)
+    }
 }
 
-export default ApiError
+export default ApiError;
