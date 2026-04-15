@@ -1,18 +1,15 @@
 import "dotenv/config";
 import app from "./src/app.js";
 
+const PORT = process.env.PORT || 5000;
 
-const start  = async()=>{
-    //connect to databse
-    app.listen(PORT,()=>{
-        console.log(`Server is running on port ${PORT} in ${process.env.NODE_ENV} mode`);
-    })
-}
+const start = async () => {
+  app.listen(PORT, () => {
+    console.log(`Server is running on port ${PORT} in ${process.env.NODE_ENV} mode`);
+  });
+};
 
-start().catch((err)=>{
-    console.log("Error starting the server: ", err);
-    process.exit(1);
-})
-const PORT =process.env.PORT || 5000;
-
-start();
+start().catch((err) => {
+  console.log("Error starting the server: ", err);
+  process.exit(1);
+});
